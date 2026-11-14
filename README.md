@@ -1,5 +1,5 @@
 <h1 align="center">Aziz Bohra</h1>
-<h3 align="center">Electronics & Communication Engineer | AI | VLSI | Wireless Systems</h3>
+<h3 align="center">Electronics & Communication Engineer</h3>
 
 <p align="center">
  Udaipur, India <br>
