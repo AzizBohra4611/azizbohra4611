@@ -1,78 +1,102 @@
 <h1 align="center">Aziz Bohra</h1>
-<h3 align="center">Electronics & Communication Engineer</h3>
+<h3 align="center">PCB Design & Hardware Engineering | Electronics & Communication Engineer</h3>
 
 <p align="center">
- Udaipur, India <br>
- azizbohr4611@gmail.com <br>
- +91-9413812473 <br>
- <a href="https://github.com/AzizBohra4611">GitHub</a> |
- <a href="https://www.linkedin.com/in/aziz-bohra-51a061294/">LinkedIn</a>
+Udaipur, Rajasthan, India<br>
+azizbohr4611@gmail.com<br>
++91-9413812473<br>
+<a href="https://github.com/AzizBohra4611">GitHub</a> |
+<a href="https://www.linkedin.com/in/aziz-bohra-51a061294/">LinkedIn</a>
 </p>
 
-___
+---
 
-##  Education
+## Professional Summary
 
-**B.Tech – Electronics & Communication Engineering (2022 – 2026)**  
-Techno India NJR Institute of Technology, Udaipur, India  
+Electronics and Communication Engineering graduate with practical
+experience in PCB design using KiCad, electronic circuit design,
+schematic development, and PCB layout. Familiar with DC-DC converter
+design, electronic device simulation using NgSpice, and embedded
+systems programming in C. Seeking opportunities in PCB Design,
+Hardware Engineering, and Electronics R&D.
+
+---
+
+## Education
+
+**B.Tech – Electronics & Communication Engineering (2022–2026)**  
+Techno India NJR Institute of Technology, Udaipur, India
 
 **Relevant Coursework:**  
-Wireless Communication, Antennas & Wave Propagation, Computer Networks,  
-VLSI Design, Signal Processing, Power Electronics  
+Wireless Communication, Antennas & Wave Propagation, Computer Networks,
+VLSI Design, Signal Processing, Power Electronics
 
-___
+---
 
-##  Technical Skills
+## Technical Skills
 
-###  Programming :
-C, Python  MATLAB
+**PCB & Hardware Design:**  
+KiCad, Schematic Design, PCB Layout, Footprint Selection,
+Electronic Circuit Design, DC-DC Converter Fundamentals
 
-### Wireless & Systems :
-4G/5G Fundamentals ,OFDM, MIMO, Modulation Techniques, RF & Antenna Theory  
+**Simulation & Engineering Tools:**  
+NgSpice, CST Studio, MATLAB, VS Code, Git & GitHub
 
-###  VLSI & Hardware :
-Digital System Design   
+**Programming:**  
+C, Python, Embedded C
 
-### Tools : 
-VS Code, CST Studio ,Git & GitHub, NgSpice  
+**Electronics & Communication:**  
+Digital System Design, RF & Antenna Theory, OFDM, MIMO,
+Modulation Techniques, 4G/5G Fundamentals
 
-____
+---
 
-##  Professional Experience
+## Professional Experience
 
-### Machine Learning Engineer Intern  
-**TechX Labs, Inc.** – Remote (Boston, MA, USA)  
-*Merch 2026 – April 2026*
+### Machine Learning Engineer Intern
+**TechX Labs, Inc. – Remote (Boston, MA, USA)**  
+*March 2026 – April 2026*
 
-- Deployment of AWS EC2 instances for development environments  
-- Configured Ubuntu-based cloud servers and installed Node.js runtime environments  
-- Managed source code repositories using Git & GitHub  
+- Set up AWS EC2 instances for development environments.
+- Configured Ubuntu-based cloud servers and installed Node.js.
+- Managed source code repositories using Git and GitHub.
 
-___
-##  Projects
+---
+
+## Projects
+
+### Buck-Boost Converter PCB Design
+**Tools: KiCad**
+
+- Developed an electronic converter circuit schematic.
+- Worked on component symbols, footprint selection, and PCB layout.
+- Designed a PCB implementation of a buck-boost converter.
+- Practiced PCB design workflow from schematic development to board layout.
 
 ### Antenna Simulation using CST Studio
-- Designed and simulated microstrip antenna structures  
-- Analyzed S-parameters, return loss, and radiation patterns  
 
-###  Snake Game (Python)
-- Developed classic Snake game with movement mechanics and collision detection  
-- Implemented score tracking and boundary constraints  
+- Designed and simulated microstrip antenna structures.
+- Analyzed S-parameters, return loss, and radiation patterns.
 
-____
+### Snake Game using Python
+
+- Developed a classic Snake game with movement mechanics
+  and collision detection.
+- Implemented score tracking and boundary constraints.
+
+---
 
 ## Certifications
 
-- **Sensor Technologies: Physics, Fabrication, and Circuits – NPTEL**  
-- **Antenna Design and Simulation Training – Techno India NJR Institute of Technology**  
-  - Skills: CST Microwave Studio  
-- **Embedded System Design Using C Programming – Maven Silicon (Aug 2025)**  
-  - Skills: Embedded C, Embedded Systems  
+- **Sensor Technologies: Physics, Fabrication, and Circuits – NPTEL**
+- **Antenna Design and Simulation Training – Techno India NJR**
+  - CST Microwave Studio
+- **Embedded System Design Using C Programming – Maven Silicon**
+  - Embedded C, Embedded Systems
 - **Electronic Device Simulation (NgSpice) and Analysis – NPTEL**
 
-____
+---
 
-## Soft Skills:
-Problem Solving ,Logical Thinking, Time Management  
+## Soft Skills
 
-____
+Problem Solving | Logical Thinking | Time Management
